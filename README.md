@@ -84,8 +84,6 @@ http://localhost:30141
 - 但不是所有人都一定是 `7890`
 - 也有人使用 `10809`、`20171` 或其他端口
 
-也就是说：
-
 - **Clash 系列常见端口可以参考 `7890`**
 - **最终仍然要以你自己电脑里的 HTTP 代理端口为准**
 
@@ -123,17 +121,9 @@ http://localhost:30141
 - 已登录 `Pi CLI / Codex`
 - 配置文件里填的是当前电脑自己的代理端口
 
-### 2. 会不会带上我的登录信息
 
-正常不会。
 
-本仓库不应提交：
-
-- `pi-web-proxy.config.json`
-- 任意认证文件、token、cookie、session
-- 你用户目录下的登录状态文件
-
-### 3. 如果还是 `fetch failed` 怎么办
+### 2. 如果还是 `fetch failed` 怎么办
 
 先检查：
 
@@ -146,27 +136,6 @@ http://localhost:30141
 
 - `4-检测代理和登录.bat`
 
-## 仓库结构
-
-- `src/`：启动与诊断脚本源码
-- `launcher.ps1`：主启动脚本
-- `1-首次安装.bat` 到 `6-打包分享.bat`：Windows 双击入口
-- `pi-web-proxy.config.example.json`：配置模板
-- `docs/给别人看的使用说明.txt`：给最终使用者的短说明
-- `docs/视频教程口播稿.txt`：视频教程口播稿
-
-## 发布建议
-
-推荐的发布方式：
-
-- GitHub 仓库：放源码
-- GitHub Release：上传打包后的 zip
-
-不建议提交：
-
-- `node_modules`
-- `pi-web-proxy.config.json`
-- 任意认证信息
 
 ## License
 
