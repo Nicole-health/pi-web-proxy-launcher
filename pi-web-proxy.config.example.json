@@ -1,0 +1,11 @@
+{
+  "proxy": {
+    "enabled": true,
+    "url": "http://127.0.0.1:7890",
+    "noProxy": "localhost,127.0.0.1,::1"
+  },
+  "piWeb": {
+    "packageSpec": "@agegr/pi-web@latest",
+    "extraArgs": []
+  }
+}

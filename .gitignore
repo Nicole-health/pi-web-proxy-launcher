@@ -1,0 +1,8 @@
+node_modules/
+work/
+outputs/
+pi-web-proxy.config.json
+*.log
+*.tmp
+Thumbs.db
+.DS_Store

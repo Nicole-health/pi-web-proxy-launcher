@@ -1,0 +1,18 @@
+{
+  "name": "pi-web-proxy-launcher",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Launch @agegr/pi-web with explicit proxy support.",
+  "type": "module",
+  "scripts": {
+    "start": "node ./src/launch.js",
+    "start:direct": "node ./src/launch.js --direct",
+    "start:proxy": "node ./src/launch.js --proxy",
+    "test:proxy": "node ./src/proxy-test.js",
+    "test:endpoint": "node ./src/endpoint-test.js",
+    "test:codex-auth": "node ./src/codex-auth-test.js"
+  },
+  "dependencies": {
+    "@agegr/pi-web": "^0.7.0"
+  }
+}
